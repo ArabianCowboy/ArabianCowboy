@@ -1,0 +1,35 @@
+# Redraws the banner's activity matrix from the public contribution calendar.
+# Uses only the workflow's own token and the Python already on the runner.
+name: Refresh activity matrix
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # daily, 06:17 Riyadh time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity-matrix
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Redraw and commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+          cd repo
+          python3 tools/update_activity.py
+          python3 -c "import xml.dom.minidom; xml.dom.minidom.parse('assets/hero.svg')"
+          if git diff --quiet; then echo "No change today."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Refresh activity matrix"
+          git push

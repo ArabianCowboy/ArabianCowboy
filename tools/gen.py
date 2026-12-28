@@ -2,8 +2,8 @@
 """Generates every SVG used by the profile README.
 
 Design: a regulatory-document look. Navy ground, vellum type, ruled tables
-instead of cards, a three-colour bar as the only recurring mark, and one
-animation (the screening matrix in the banner).
+a three-colour bar as the recurring mark, animated tool cards, and a banner
+matrix that shows real GitHub activity (see tools/update_activity.py).
 
 Type is converted to outlines, so it looks the same on every device and no
 font has to load: Besley (headings), Atkinson Hyperlegible Next (text) and
@@ -14,8 +14,8 @@ Setup (once):   cd tools && npm install @fontsource/besley \
                 pip install fonttools brotli uharfbuzz
 Run:            python3 tools/gen.py        (writes into ./assets)
 """
+import json
 import os
-import random
 import sys
 from html import escape as esc
 from io import BytesIO
@@ -23,6 +23,9 @@ from io import BytesIO
 import uharfbuzz as hb
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import matrix  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "assets")
@@ -185,34 +188,19 @@ def hero():
             d.hair(L0, L1, y + 9)
             d.hair(R0, R1, y + 9)
 
-    # screening matrix: every cell is a drug-event pair, three get flagged
-    cols, rows, cell, pitch, T = 16, 9, 12, 16, 7.0
-    x0, y0 = R0, 40
-    travel = cols * pitch
-    rnd = random.Random(7)
-    flagged = {(4, 2): 0, (9, 6): 1, (13, 3): 2}
-    for c in range(cols):
-        delay = (c * pitch + cell / 2) / travel * T
-        cells = ""
-        for r in range(rows):
-            if (c, r) in flagged:
-                continue
-            o = rnd.choice([.07, .07, .10, .10, .14, .18, .24])
-            cells += f'<rect x="{x0+c*pitch}" y="{y0+r*pitch}" width="{cell}" height="{cell}" fill="{VEL}" fill-opacity="{o}"/>'
-        d.add(f'<g class="col" style="animation-delay:{delay:.2f}s">{cells}</g>')
-    for (c, r) in flagged:
-        delay = (c * pitch + cell / 2) / travel * T
-        x, y = x0 + c * pitch, y0 + r * pitch
-        d.add(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" fill="{VEL}" fill-opacity=".1"/>'
-              f'<g class="flag" style="animation-delay:{delay:.2f}s">'
-              f'<rect class="ping" style="animation-delay:{delay:.2f}s" x="{x}" y="{y}" width="{cell}" height="{cell}" fill="none" stroke="{BRASS}" stroke-width="1.2"/>'
-              f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" fill="{BRASS}"/></g>')
-    mh = rows * pitch - (pitch - cell)
-    d.add(f'<g class="beam"><rect x="{x0-22}" y="{y0-4}" width="22" height="{mh+8}" fill="{VEL}" fill-opacity=".05"/>'
-          f'<rect x="{x0-1}" y="{y0-4}" width="1.5" height="{mh+8}" fill="{VEL}"/></g>')
-    d.text("Screening drug–event pairs", R0, 206, "t4", 12.5, SLATE)
-    d.add(f'<rect x="{R1-70}" y="197" width="9" height="9" fill="{BRASS}"/>')
-    d.text("3 flagged", R1, 206, "t5", 12.5, VEL, "end")
+    # activity matrix: one cell per day of GitHub activity, redrawn daily by tools/update_activity.py
+    try:
+        with open(os.path.join(HERE, "..", "data", "activity.json")) as f:
+            counts = json.load(f)["counts"]
+    except FileNotFoundError:
+        counts = matrix.sample_counts()
+    T, travel = matrix.T, matrix.COLS * matrix.PITCH
+    d.add(matrix.START)
+    d.add(matrix.render(counts))
+    d.add(matrix.END)
+    d.text("GitHub activity by day", R0, 206, "t4", 12.5, SLATE)
+    w = d.text("3 busiest days", R1, 206, "t5", 12.5, VEL, "end")
+    d.add(f'<rect x="{R1-w-15:.1f}" y="197" width="9" height="9" fill="{BRASS}"/>')
 
     d.css = f"""
 .col{{opacity:.6;animation:scan {T}s linear infinite}}

@@ -4,11 +4,13 @@
   so nothing here can break or hit a rate limit. Text is drawn as outlines,
   so it looks the same on every device.
   To change one, edit tools/gen.py and run it (setup notes are at its top).
+  The banner matrix shows real GitHub activity; a daily workflow redraws it
+  (.github/workflows/activity.yml).
   Earlier versions are kept on the backup-v1 and backup-v2 branches.
 -->
 
 <p>
-<a href="https://www.aifoudahub.com"><img src="assets/hero.svg" width="100%" alt="Mohammed Fouda (د. محمد فودة). AI in pharmacovigilance and drug safety. Director, Medication Error Department, SFDA. Head of the AI Team, Drug Sector, SFDA. Chair, ISoP AI in Pharmacovigilance SIG. Member, ICMRA AI Steering Committee. 17 years of experience, 9 AI tools shipped, 8+ publications, AI team of 15+ people."></a>
+<a href="https://www.aifoudahub.com"><img src="assets/hero.svg" width="100%" alt="Mohammed Fouda (د. محمد فودة). AI in pharmacovigilance and drug safety. Director, Medication Error Department, SFDA. Head of the AI Team, Drug Sector, SFDA. Chair, ISoP AI in Pharmacovigilance SIG. Member, ICMRA AI Steering Committee. 17 years of experience, 9 AI tools shipped, 8+ publications, AI team of 15+ people. The grid shows GitHub activity by day, with the three busiest days marked."></a>
 </p>
 
 <p>
