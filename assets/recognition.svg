@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 222" width="900" height="222" role="img" aria-label="Recognition: ICMRA AI Steering Committee member; Chair, ISoP AI in Pharmacovigilance SIG; Director, SFDA Medication Error Department; SDAIA × Stanford Hackathon Champion; The Eye Hackathon Top 4 Finalist; Distinguished project, SFDA Regulatory Research Day 2024; Reviewer for Pharmacoepidemiology &amp; Drug Safety and Vaccine">
+<title>Recognition: ICMRA AI Steering Committee member; Chair, ISoP AI in Pharmacovigilance SIG; Director, SFDA Medication Error Department; SDAIA × Stanford Hackathon Champion; The Eye Hackathon Top 4 Finalist; Distinguished project, SFDA Regulatory Research Day 2024; Reviewer for Pharmacoepidemiology &amp; Drug Safety and Vaccine</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.p{animation:blink 2.2s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<g transform="translate(0.0 0.0)">
+<rect x=".5" y=".5" width="442.0" height="103" rx="12" fill="#0f141d" stroke="#1e2632"/>
+<rect x="22" y="0" width="54" height="2.5" rx="1" fill="#2dd4bf"/>
+<text class="m" x="22" y="32" font-size="11" letter-spacing="1.5" fill="#2dd4bf">GLOBAL AI GOVERNANCE</text>
+<circle cx="26" cy="57" r="2" fill="#2dd4bf"/><text x="38" y="61.5" font-size="12.8" fill="#93a1b3">Member, ICMRA AI Steering Committee</text><circle cx="26" cy="78" r="2" fill="#2dd4bf"/><text x="38" y="82.5" font-size="12.8" fill="#93a1b3">Chair, ISoP AI in Pharmacovigilance SIG</text>
+<circle class="p" style="animation-delay:0.0s" cx="421.0" cy="26" r="3" fill="#2dd4bf"/>
+</g>
+<g transform="translate(457.0 0.0)">
+<rect x=".5" y=".5" width="442.0" height="103" rx="12" fill="#0f141d" stroke="#1e2632"/>
+<rect x="22" y="0" width="54" height="2.5" rx="1" fill="#38bdf8"/>
+<text class="m" x="22" y="32" font-size="11" letter-spacing="1.5" fill="#38bdf8">MEDICATION SAFETY LEADERSHIP</text>
+<circle cx="26" cy="57" r="2" fill="#38bdf8"/><text x="38" y="61.5" font-size="12.8" fill="#93a1b3">Director, SFDA Medication Error Department</text><circle cx="26" cy="78" r="2" fill="#38bdf8"/><text x="38" y="82.5" font-size="12.8" fill="#93a1b3">Names, labeling and packaging — look-alike / sound-alike risk</text>
+<circle class="p" style="animation-delay:0.4s" cx="421.0" cy="26" r="3" fill="#38bdf8"/>
+</g>
+<g transform="translate(0.0 118.0)">
+<rect x=".5" y=".5" width="442.0" height="103" rx="12" fill="#0f141d" stroke="#1e2632"/>
+<rect x="22" y="0" width="54" height="2.5" rx="1" fill="#a78bfa"/>
+<text class="m" x="22" y="32" font-size="11" letter-spacing="1.5" fill="#a78bfa">AWARD-WINNING APPLIED AI</text>
+<circle cx="26" cy="57" r="2" fill="#a78bfa"/><text x="38" y="61.5" font-size="12.8" fill="#93a1b3">SDAIA × Stanford Hackathon Champion (first-place ML model)</text><circle cx="26" cy="78" r="2" fill="#a78bfa"/><text x="38" y="82.5" font-size="12.8" fill="#93a1b3">The Eye Hackathon — Top 4 Finalist</text>
+<circle class="p" style="animation-delay:0.8s" cx="421.0" cy="26" r="3" fill="#a78bfa"/>
+</g>
+<g transform="translate(457.0 118.0)">
+<rect x=".5" y=".5" width="442.0" height="103" rx="12" fill="#0f141d" stroke="#1e2632"/>
+<rect x="22" y="0" width="54" height="2.5" rx="1" fill="#e3b341"/>
+<text class="m" x="22" y="32" font-size="11" letter-spacing="1.5" fill="#e3b341">RESEARCH &amp; PEER REVIEW</text>
+<circle cx="26" cy="57" r="2" fill="#e3b341"/><text x="38" y="61.5" font-size="12.8" fill="#93a1b3">Distinguished project, SFDA Regulatory Research Day 2024</text><circle cx="26" cy="78" r="2" fill="#e3b341"/><text x="38" y="82.5" font-size="12.8" fill="#93a1b3">Reviewer — Pharmacoepidemiology &amp; Drug Safety, Vaccine</text>
+<circle class="p" style="animation-delay:1.2s" cx="421.0" cy="26" r="3" fill="#e3b341"/>
+</g>
+</svg>

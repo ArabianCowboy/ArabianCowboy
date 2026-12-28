@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 129 36" width="129" height="36" role="img" aria-label="Portfolio">
+<title>Portfolio</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.d{animation:blink 2.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x=".5" y=".5" width="128" height="35" rx="17.5" fill="#0e1117" stroke="#1e2632"/>
+<circle class="d" cx="18" cy="18" r="3.2" fill="#2dd4bf"/>
+<text class="m" x="30" y="22.5" font-size="12.5" fill="#e6edf3">Portfolio</text>
+<text class="m a" x="107" y="22.5" font-size="12.5" fill="#2dd4bf">↗</text>
+
+</svg>

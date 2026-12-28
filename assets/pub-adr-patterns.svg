@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 129" width="900" height="129" role="img" aria-label="Descriptive Study of Adverse Drug Reaction Patterns with Antineoplastic and Immunomodulating Agents Reported to the National Pharmacovigilance Centre in Saudi Arabia (2018–2020). Medicine, 2025. doi:10.1097/MD.0000000000046290">
+<title>Descriptive Study of Adverse Drug Reaction Patterns with Antineoplastic and Immunomodulating Agents Reported to the National Pharmacovigilance Centre in Saudi Arabia (2018–2020). Medicine, 2025. doi:10.1097/MD.0000000000046290</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.rn{animation:rn 3.4s 0.4s ease-in-out infinite}@keyframes rn{from{transform:translateY(-26px)}to{transform:translateY(129px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<defs><clipPath id="c"><rect width="900" height="129" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="900" height="129" fill="#0f141d"/><rect width="3" height="129" fill="#38bdf8"/>
+<rect class="rn" width="3" height="26" fill="#fff" opacity=".9"/></g>
+<rect x=".5" y=".5" width="899" height="128" rx="11.5" fill="none" stroke="#1e2632"/>
+<text class="m" x="28" y="36" font-size="19" font-weight="700" fill="#38bdf8">2025</text>
+<text class="m" x="28" y="56" font-size="9" letter-spacing="1" fill="#5b6778">PUBLISHED</text>
+<text x="130" y="33" font-size="15" font-weight="600" fill="#e6edf3">Descriptive Study of Adverse Drug Reaction Patterns with Antineoplastic and</text><text x="130" y="54" font-size="15" font-weight="600" fill="#e6edf3">Immunomodulating Agents Reported to the National Pharmacovigilance Centre in Saudi</text><text x="130" y="75" font-size="15" font-weight="600" fill="#e6edf3">Arabia (2018–2020)</text>
+<text x="130" y="102" font-size="12.5" font-style="italic" fill="#93a1b3">Medicine</text>
+<text class="m" x="876" y="102" font-size="11" fill="#38bdf8" text-anchor="end">doi:10.1097/MD.0000000000046290 ↗</text>
+
+</svg>
