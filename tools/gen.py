@@ -264,8 +264,8 @@ def thaqib():
                   "study, to find names that look or sound alike.", "t4", 15.5, 470)
     for i, line in enumerate(desc):
         d.text(line, 28, 88 + i * 22, "t4", 15.5, SLATE)
-    d.add(f'<rect x="28" y="148" width="9" height="9" fill="{MAL}"/>')
-    w = d.text("Live, in beta", 44, 157, "t5", 13.5)
+    d.add(f'<rect class="bl" x="28" y="148" width="9" height="9" fill="{MAL}"/>')
+    w = d.text("Live demo, in beta", 44, 157, "t5", 13.5)
     d.text("thaqib.aifoudahub.com", 44 + w + 18, 157, "t4", 13.5, SLATE)
 
     # tall-man lettering: the look-alike pair, with the part that differs set apart
@@ -275,60 +275,131 @@ def thaqib():
         y = 76 + row * 50
         x = mx
         x += d.text("hydr", x, y, "t7", size, VEL, opacity=.5)
-        wm = d.text(mid, x, y, "t7", size, BRASS)
-        d.add(f'<rect x="{x:.1f}" y="{y+8}" width="{wm:.1f}" height="2" fill="{BRASS}"/>')
+        wm = d.text(mid, x, y, "t7", size, BRASS, cls=f"tm tm{row}")
+        d.add(f'<rect class="ul ul{row}" x="{x:.1f}" y="{y+8}" width="{wm:.1f}" height="2" fill="{BRASS}"/>')
         x += wm
         d.text("zine", x, y, "t7", size, VEL, opacity=.5)
     d.text("Two names that are easy to confuse", mx, 158, "t4", 12.5, SLATE)
+    d.css = """
+.bl{animation:bl 1.6s ease-in-out infinite}@keyframes bl{0%,100%{opacity:1}50%{opacity:.25}}
+.tm{animation:tm 4s ease-in-out infinite}.tm1{animation-delay:2s}
+@keyframes tm{0%,45%,100%{opacity:.45}12%,30%{opacity:1}}
+.ul{transform-box:fill-box;transform-origin:left center;animation:ul 4s ease-in-out infinite}.ul1{animation-delay:2s}
+@keyframes ul{0%,45%,100%{transform:scaleX(0)}12%,30%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ul{transform:none}}
+"""
     d.save("feature-thaqib.svg")
 
 
-# ───────────────────────────── tool register ─────────────────────────────
-def pictogram(kind):
-    def st(w=1.8):
-        return f'fill="none" stroke="{BRASS}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"'
-    s = st()
-    return {
-        "bars": f'<path d="M3 9h34M3 20h24M3 31h13" {st(5)}/>',
-        "docs": f'<rect x="3" y="4" width="18" height="25" rx="2" {s} opacity=".55"/><rect x="17" y="11" width="18" height="25" rx="2" fill="{NAVY}" stroke="{BRASS}" stroke-width="1.8"/><path d="M21.5 24l3.5 3.5 6-7" {s}/>',
-        "radar": f'<circle cx="20" cy="20" r="2.6" fill="{BRASS}"/><circle cx="20" cy="20" r="8" {s}/><circle cx="20" cy="20" r="14" {s} opacity=".6"/><circle cx="20" cy="20" r="18.5" {s} opacity=".3"/>',
-        "pulse": f'<path d="M1 24h8l5-15 6 24 5-14 3 5h11" {s}/>',
-        "chat": f'<path d="M5 7h30a3 3 0 013 3v15a3 3 0 01-3 3H17l-8 7v-7H5a3 3 0 01-3-3V10a3 3 0 013-3z" {s}/><path d="M11 17.5h18" {st(3.4)} stroke-dasharray=".1 8"/>',
-        "packs": f'<rect x="3" y="5" width="14" height="30" rx="2" {s}/><rect x="23" y="5" width="14" height="30" rx="2" {s}/><path d="M7 13h6M27 13h6" {s} opacity=".6"/><path d="M0 22h40" {st(1.2)}/>',
-        "feed": f'<path d="M3 10h24M3 20h34M3 30h18" {s}/><circle cx="35" cy="10" r="2.6" fill="{BRASS}"/>',
-        "cite": f'<path d="M3 10h14M3 20h10M3 30h22" {s} opacity=".6"/><rect x="22" y="6" width="15" height="15" rx="2" {s}/><path d="M28.5 10.5l1.5-1v8" {st(1.5)}/>',
-        "lens": f'<path d="M3 9h34M3 31h34" {s} opacity=".5"/><circle cx="17" cy="20" r="8.5" fill="{NAVY}" stroke="{BRASS}" stroke-width="1.8"/><path d="M23.5 26.5l6 6" {s}/><path d="M13 20h8" {s}/>',
-    }[kind]
+# ───────────────────────────── tool cards ─────────────────────────────
+BLUE = "#6FB1E8"
+ACCENTS = [MAL, BRASS, BLUE]
 
+ICON_CSS = """
+.gr{transform-box:fill-box;transform-origin:left center;animation:gr 3.6s ease-in-out infinite}
+@keyframes gr{0%,100%{transform:scaleX(.35)}50%{transform:scaleX(1)}}
+.dr{animation:dr 3.2s ease-in-out infinite}
+@keyframes dr{0%,15%{stroke-dashoffset:1}50%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+.dr2{animation:dr2 3.4s linear infinite}
+@keyframes dr2{0%{stroke-dashoffset:1}60%,90%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.rp{animation:rp 2s ease-in-out infinite}
+@keyframes rp{0%,100%{opacity:.2}40%{opacity:1}}
+.bl{animation:bl 1.6s ease-in-out infinite}
+@keyframes bl{0%,100%{opacity:1}50%{opacity:.25}}
+.sc{animation:sc 2.6s ease-in-out infinite alternate}
+@keyframes sc{from{transform:translateY(0)}to{transform:translateY(27px)}}
+.ln{animation:ln 4s ease-in-out infinite alternate}
+@keyframes ln{from{transform:translateX(0)}to{transform:translateX(14px)}}
+.top{animation:top 4.5s linear infinite}
+@keyframes top{from{transform:translateX(-90px)}to{transform:translateX(290px)}}
+"""
+
+
+def pictogram(kind, col):
+    hi = VEL if col == BRASS else BRASS
+
+    def st(stroke=col, w=1.7, fill="none"):
+        return f'fill="{fill}" stroke="{stroke}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"'
+    s = st()
+    if kind == "bars":
+        return "".join(
+            f'<rect class="gr" style="animation-delay:{i*.25}s" x="2" y="{6+i*11}" width="{w}" height="6" rx="1" fill="{col}" opacity="{o}"/>'
+            for i, (w, o) in enumerate([(36, 1), (26, .7), (15, .45)]))
+    if kind == "docs":
+        return (f'<rect x="3" y="5" width="17" height="24" rx="2" {s} opacity=".55"/>'
+                f'<rect x="17" y="11" width="17" height="24" rx="2" {st(fill=NAVY)}/>'
+                f'<path class="dr" d="M21.5 23.5l3.5 3.5 6-7" {st(hi)} pathLength="1" stroke-dasharray="1"/>')
+    if kind == "radar":
+        return (f'<circle cx="20" cy="20" r="2.6" fill="{col}"/>' + "".join(
+            f'<circle class="rp" style="animation-delay:{i*.5}s" cx="20" cy="20" r="{r}" {s}/>' for i, r in enumerate([7, 12, 17])))
+    if kind == "pulse":
+        return (f'<path class="dr2" d="M1 24h8l5-15 6 24 5-14 3 5h11" {s} pathLength="1" stroke-dasharray="1"/>'
+                f'<rect class="bl" x="11.5" y="6.5" width="5" height="5" fill="{hi}"/>')
+    if kind == "chat":
+        return (f'<path d="M5 8h30a3 3 0 013 3v15a3 3 0 01-3 3H17l-8 7v-7H5a3 3 0 01-3-3V11a3 3 0 013-3z" {s}/>' + "".join(
+            f'<circle class="bl" style="animation-delay:{i*.3}s" cx="{12+i*8}" cy="18.5" r="2" fill="{col}"/>' for i in range(3)))
+    if kind == "packs":
+        return (f'<rect x="3" y="6" width="14" height="28" rx="2" {s}/><rect x="23" y="6" width="14" height="28" rx="2" {s}/>'
+                f'<path d="M7 14h6M27 14h6" {s} opacity=".6"/>'
+                f'<rect class="sc" x="0" y="6" width="40" height="1.6" fill="{hi}"/>')
+    if kind == "feed":
+        return (f'<path d="M3 11h24M3 20h30M3 29h18" {s}/>'
+                f'<rect class="bl" x="32" y="8" width="6" height="6" fill="{hi}"/>')
+    if kind == "cite":
+        return (f'<path d="M3 10h14M3 20h10M3 30h22" {s} opacity=".6"/>'
+                f'<g class="bl"><rect x="22" y="6" width="15" height="15" rx="2" {st(fill=NAVY)}/><path d="M28.5 10.5l1.5-1v8" {st(w=1.5)}/></g>')
+    if kind == "lens":
+        return (f'<path d="M3 10h34M3 19h34M3 28h34" {s} opacity=".45"/>'
+                f'<g class="ln"><circle cx="12" cy="19" r="8" {st(fill=NAVY)}/>'
+                f'<path d="M18 25l5 5" {s}/><path d="M8 19h8" {st(hi)}/></g>')
+    return ""
+
+
+LIVE = {
+    "aiprio": "https://aiprio.aifoudahub.com/",
+    "benchvision": "https://benchvisiongimini-service-232737918334.us-central1.run.app/",
+    "falconreg": "https://falconreg-811000063414.us-central1.run.app/",
+    "signal-sight": "https://signal-sight.aifoudahub.com/",
+    "qppv": "https://qppv-chatbot-service-175662258949.us-central1.run.app/",
+    "artguard": "https://artwork-similarity.aifoudahub.com/",
+    "sfda-copilot": "https://sfda-copilot.aifoudahub.com/",
+    "spc-insightlens": "https://spc-insightlens.aifoudahub.com/",
+}
 
 TOOLS = [
-    ("aiprio", "AiPrio", "Ranks requests for AI automation by weighted priority, with heat maps and PDF reports.", "Flask, data viz", "bars", True),
-    ("benchvision", "BenchVision", "Accelerated benchmarking of regulatory documents against gold standards.", "PDF, Flask", "docs", False),
-    ("falconreg", "FalconReg", "Instant similarity search across thousands of SPC documents.", "FAISS, TF-IDF", "radar", False),
-    ("signal-sight", "Signal Sight", "Streamlined signal detection with multi-agent analysis and visualization.", "Flask, LangChain", "pulse", True),
-    ("qppv", "QPPV Smart Assistance", "Intelligent support for QPPVs with historical context retrieval.", "FAISS, hybrid retrieval", "chat", False),
-    ("artguard", "ArtGuard", "AI-powered detection of look-alike medication packaging errors.", "Computer vision", "packs", True),
-    ("sfda-scraper", "SFDA Scraper", "Real-time intelligence dashboard for monitoring regulatory updates.", "FastAPI, SQLite", "feed", False),
-    ("sfda-copilot", "SFDA Copilot", "Smart AI assistant for SFDA regulations and guidance, with a source for every answer.", "Flask, RAG", "cite", True),
-    ("spc-insightlens", "SPC InsightLens", "Automated comparison of product characteristics to ensure consistency.", "Flask, TF-IDF, PDF", "lens", True),
+    ("aiprio", "AiPrio", "Ranks requests for AI automation by weighted priority, with heat maps and PDF reports.", "Flask, data viz", "bars"),
+    ("benchvision", "BenchVision", "Accelerated benchmarking of regulatory documents against gold standards.", "PDF, Flask", "docs"),
+    ("falconreg", "FalconReg", "Instant similarity search across thousands of SPC documents.", "FAISS, TF-IDF", "radar"),
+    ("signal-sight", "Signal Sight", "Streamlined signal detection with multi-agent analysis and visualization.", "Flask, LangChain", "pulse"),
+    ("qppv", "QPPV Smart Assistance", "Intelligent support for QPPVs with historical context retrieval.", "FAISS, hybrid retrieval", "chat"),
+    ("artguard", "ArtGuard", "AI-powered detection of look-alike medication packaging errors.", "Computer vision", "packs"),
+    ("sfda-scraper", "SFDA Scraper", "Real-time intelligence dashboard for monitoring regulatory updates.", "FastAPI, SQLite", "feed"),
+    ("sfda-copilot", "SFDA Copilot", "Smart AI assistant for SFDA regulations and guidance, with a source for every answer.", "Flask, RAG", "cite"),
+    ("spc-insightlens", "SPC InsightLens", "Automated comparison of product characteristics to ensure consistency.", "Flask, TF-IDF, PDF", "lens"),
 ]
 
 
 def tools():
-    W, H = 900, 72
-    for slug, name, desc, method, pic, live in TOOLS:
+    W, H = 290, 184
+    for i, (slug, name, desc, method, pic) in enumerate(TOOLS):
+        col = ACCENTS[i % 3]
+        live = bool(LIVE.get(slug))
         d = Doc(W, H, f"{name}. {desc} {'Live demo.' if live else 'In the portfolio.'}")
-        d.panel(0)
-        d.add(f'<g transform="translate(28 20) scale(.8)">{pictogram(pic)}</g>')
-        d.text(name, 80, 31, "d6", 18.5)
-        d.text(desc, 80, 54, "t4", 14, SLATE)
+        d.css = ICON_CSS
+        d.add(f'<clipPath id="c"><rect width="{W}" height="{H}" rx="6"/></clipPath>')
+        d.panel(6)
+        d.add(f'<g clip-path="url(#c)"><rect width="{W}" height="3" fill="{col}"/>'
+              f'<rect class="top" style="animation-delay:{i*.4:.1f}s" width="90" height="3" fill="{VEL}" fill-opacity=".75"/></g>')
+        d.add(f'<g transform="translate(232 20) scale(.95)">{pictogram(pic, col)}</g>')
+        d.text(method, 20, 38, "t4i", 12.5, col)
+        d.text(name, 19, 76, "d6", 18.5)
+        for j, line in enumerate(d.wrap(desc, "t4", 13.5, 250)):
+            d.text(line, 20, 100 + j * 19, "t4", 13.5, SLATE)
         if live:
-            w = d.measure("Live demo", "t5", 13.5)
-            d.add(f'<rect x="{872-w-15:.1f}" y="22" width="9" height="9" fill="{MAL}"/>')
-            d.text("Live demo", 872, 31, "t5", 13.5, VEL, "end")
+            d.add(f'<rect class="bl" x="20" y="155" width="9" height="9" fill="{MAL}"/>')
+            d.text("Live demo", 36, 164, "t5", 13)
         else:
-            d.text("In portfolio", 872, 31, "t4", 13.5, SLATE, "end")
-        d.text(method, 872, 54, "t4i", 13.5, SLATE, "end")
+            d.text("In portfolio", 20, 164, "t4", 13, SLATE)
         d.save(f"tool-{slug}.svg")
 
 
@@ -347,9 +418,11 @@ def minto():
     # the Minto pyramid: one answer, the arguments under it, the evidence under those
     px, py = 728, 34
     s = f'fill="none" stroke="{BRASS}" stroke-width="1.6"'
-    d.add(f'<rect x="{px+54}" y="{py}" width="36" height="22" {s}/>'
-          f'<rect x="{px+24}" y="{py+40}" width="36" height="22" {s}/><rect x="{px+84}" y="{py+40}" width="36" height="22" {s}/>'
-          + "".join(f'<rect x="{px+i*38-4}" y="{py+80}" width="30" height="22" {s} opacity=".7"/>' for i in range(4))
+    f = f'fill="{BRASS}" stroke="{BRASS}" stroke-width="1.6"'
+    d.css = ".t{fill-opacity:.08;animation:t 3.9s ease-in-out infinite}.t1{animation-delay:.6s}.t2{animation-delay:1.2s}@keyframes t{0%,100%{fill-opacity:.08}20%{fill-opacity:.6}50%{fill-opacity:.08}}"
+    d.add(f'<rect class="t" x="{px+54}" y="{py}" width="36" height="22" {f}/>'
+          f'<rect class="t t1" x="{px+24}" y="{py+40}" width="36" height="22" {f}/><rect class="t t1" x="{px+84}" y="{py+40}" width="36" height="22" {f}/>'
+          + "".join(f'<rect class="t t2" x="{px+i*38-4}" y="{py+80}" width="30" height="22" {f}/>' for i in range(4))
           + f'<path d="M{px+72} {py+22}v9M{px+42} {py+40}v-9h60v9M{px+42} {py+62}v9M{px+11} {py+80}v-9h38v9M{px+102} {py+62}v9M{px+87} {py+80}v-9h38v9" {s} opacity=".7"/>')
     d.save("feature-minto.svg")
 

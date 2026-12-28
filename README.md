@@ -4,7 +4,7 @@
   so nothing here can break or hit a rate limit. Text is drawn as outlines,
   so it looks the same on every device.
   To change one, edit tools/gen.py and run it (setup notes are at its top).
-  The earlier animated-cards version is kept on the backup-v1 branch.
+  Earlier versions are kept on the backup-v1 and backup-v2 branches.
 -->
 
 <p>
@@ -29,19 +29,19 @@ My path is uncommon: **PharmD** from MCPHS Boston, a **Master's in Applied AI**,
 <p><br><img src="assets/h-tools.svg" width="100%" alt="Tools built for regulators"></p>
 
 <p>
-<a href="https://thaqib.aifoudahub.com/"><img src="assets/feature-thaqib.svg" width="100%" alt="Thaqib (ثاقب). Screens a proposed drug name against the names registered in Saudi Arabia and the products under study, to find names that look or sound alike. Live, in beta."></a>
+<a href="https://thaqib.aifoudahub.com/"><img src="assets/feature-thaqib.svg" width="100%" alt="Thaqib (ثاقب). Screens a proposed drug name against the names registered in Saudi Arabia and the products under study, to find names that look or sound alike. Live demo, in beta."></a>
 </p>
 
-<p>
-<a href="https://aiprio.aifoudahub.com/"><img src="assets/tool-aiprio.svg" width="100%" align="top" alt="AiPrio. Ranks requests for AI automation by weighted priority, with heat maps and PDF reports."></a>
-<a href="https://www.aifoudahub.com/v1"><img src="assets/tool-benchvision.svg" width="100%" align="top" alt="BenchVision. Accelerated benchmarking of regulatory documents against gold standards."></a>
-<a href="https://www.aifoudahub.com/v1"><img src="assets/tool-falconreg.svg" width="100%" align="top" alt="FalconReg. Instant similarity search across thousands of SPC documents."></a>
-<a href="https://signal-sight.aifoudahub.com/"><img src="assets/tool-signal-sight.svg" width="100%" align="top" alt="Signal Sight. Streamlined signal detection with multi-agent analysis and visualization."></a>
-<a href="https://www.aifoudahub.com/v1"><img src="assets/tool-qppv.svg" width="100%" align="top" alt="QPPV Smart Assistance. Intelligent support for QPPVs with historical context retrieval."></a>
-<a href="https://artwork-similarity.aifoudahub.com/"><img src="assets/tool-artguard.svg" width="100%" align="top" alt="ArtGuard. AI-powered detection of look-alike medication packaging errors."></a>
-<a href="https://www.aifoudahub.com/v1"><img src="assets/tool-sfda-scraper.svg" width="100%" align="top" alt="SFDA Scraper. Real-time intelligence dashboard for monitoring regulatory updates."></a>
-<a href="https://sfda-copilot.aifoudahub.com/"><img src="assets/tool-sfda-copilot.svg" width="100%" align="top" alt="SFDA Copilot. Smart AI assistant for SFDA regulations and guidance, with a source for every answer."></a>
-<a href="https://spc-insightlens.aifoudahub.com/"><img src="assets/tool-spc-insightlens.svg" width="100%" align="top" alt="SPC InsightLens. Automated comparison of product characteristics to ensure consistency."></a>
+<p align="center">
+  <a href="https://aiprio.aifoudahub.com/"><img src="assets/tool-aiprio.svg" width="32.8%" alt="AiPrio. Ranks requests for AI automation by weighted priority, with heat maps and PDF reports. Live demo."></a>
+  <a href="https://benchvisiongimini-service-232737918334.us-central1.run.app/"><img src="assets/tool-benchvision.svg" width="32.8%" alt="BenchVision. Accelerated benchmarking of regulatory documents against gold standards. Live demo."></a>
+  <a href="https://falconreg-811000063414.us-central1.run.app/"><img src="assets/tool-falconreg.svg" width="32.8%" alt="FalconReg. Instant similarity search across thousands of SPC documents. Live demo."></a>
+  <a href="https://signal-sight.aifoudahub.com/"><img src="assets/tool-signal-sight.svg" width="32.8%" alt="Signal Sight. Streamlined signal detection with multi-agent analysis and visualization. Live demo."></a>
+  <a href="https://qppv-chatbot-service-175662258949.us-central1.run.app/"><img src="assets/tool-qppv.svg" width="32.8%" alt="QPPV Smart Assistance. Intelligent support for QPPVs with historical context retrieval. Live demo."></a>
+  <a href="https://artwork-similarity.aifoudahub.com/"><img src="assets/tool-artguard.svg" width="32.8%" alt="ArtGuard. AI-powered detection of look-alike medication packaging errors. Live demo."></a>
+  <a href="https://www.aifoudahub.com/v1"><img src="assets/tool-sfda-scraper.svg" width="32.8%" alt="SFDA Scraper. Real-time intelligence dashboard for monitoring regulatory updates. In the portfolio."></a>
+  <a href="https://sfda-copilot.aifoudahub.com/"><img src="assets/tool-sfda-copilot.svg" width="32.8%" alt="SFDA Copilot. Smart AI assistant for SFDA regulations and guidance, with a source for every answer. Live demo."></a>
+  <a href="https://spc-insightlens.aifoudahub.com/"><img src="assets/tool-spc-insightlens.svg" width="32.8%" alt="SPC InsightLens. Automated comparison of product characteristics to ensure consistency. Live demo."></a>
 </p>
 
 <p><br><img src="assets/h-oss.svg" width="100%" alt="Open source"></p>
