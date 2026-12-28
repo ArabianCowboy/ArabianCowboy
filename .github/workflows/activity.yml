@@ -28,8 +28,9 @@ jobs:
           cd repo
           python3 tools/update_activity.py
           python3 -c "import xml.dom.minidom; xml.dom.minidom.parse('assets/hero.svg')"
-          if git diff --quiet; then echo "No change today."; exit 0; fi
+          git add -A
+          if git diff --cached --quiet; then echo "No change today."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -qam "Refresh activity matrix"
+          git commit -qm "Refresh activity matrix"
           git push

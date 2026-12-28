@@ -40,6 +40,7 @@ def main():
     if not token or not login:
         raise SystemExit("GH_TOKEN and LOGIN are required")
     days = fetch(login, token)
+    os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     with open(os.path.join(ROOT, "data", "activity.json"), "w") as f:
         json.dump({"from": days[0]["date"], "to": days[-1]["date"],
                    "counts": [d["contributionCount"] for d in days]}, f)
