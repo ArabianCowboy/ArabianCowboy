@@ -1,15 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 97 36" width="97" height="36" role="img" aria-label="Email">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 38" width="77" height="38" role="img" aria-label="Email">
 <title>Email</title>
-<style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif}
-.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
-@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
-.d{animation:blink 2.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 
-<rect x=".5" y=".5" width="96" height="35" rx="17.5" fill="#0e1117" stroke="#1e2632"/>
-<circle class="d" cx="18" cy="18" r="3.2" fill="#a78bfa"/>
-<text class="m" x="30" y="22.5" font-size="12.5" fill="#e6edf3">Email</text>
-<text class="m a" x="75" y="22.5" font-size="12.5" fill="#a78bfa">↗</text>
-
+<defs><path id="g0" d="M71 0V668H540V568H186V394H435V293H186V100H544V0Z"/><path id="g1" d="M66 0V496H151L172 424Q185 446 205.5 464.5Q226 483 255.0 494.5Q284 506 321 506Q379 506 414.0 483.5Q449 461 466 420Q495 465 538.5 485.5Q582 506 634 506Q694 506 729.0 482.0Q764 458 780.0 414.0Q796 370 796 310V0H690V281Q690 318 683.5 349.5Q677 381 656.5 400.0Q636 419 593 419Q542 419 513.0 380.5Q484 342 484 267V0H378V281Q378 318 371.5 349.5Q365 381 345.0 400.0Q325 419 282 419Q248 419 223.0 401.5Q198 384 185.0 349.5Q172 315 172 266V0Z"/><path id="g2" d="M201 -12Q154 -12 114.5 5.0Q75 22 51.5 54.0Q28 86 28 131Q28 190 69.5 226.0Q111 262 187.0 281.5Q263 301 367 310V322Q367 371 341.0 399.0Q315 427 262 427Q221 427 193.5 408.5Q166 390 158 356L62 387Q83 442 136.5 474.0Q190 506 262 506Q367 506 417.5 457.5Q468 409 468 303V189Q468 151 470.5 116.5Q473 82 477.5 52.5Q482 23 486 0H388L369 65Q345 28 303.5 8.0Q262 -12 201 -12ZM232 67Q269 67 300.0 80.0Q331 93 349.0 122.5Q367 152 367 204V236Q260 227 201.0 205.0Q142 183 142 136Q142 105 166.5 86.0Q191 67 232 67Z"/><path id="g3" d="M97 0V413H23V496H204V0ZM143 586Q114 586 93.0 607.0Q72 628 72 657Q72 687 93.0 707.5Q114 728 143 728Q173 728 193.5 707.5Q214 687 214 657Q214 628 193.5 607.0Q173 586 143 586Z"/><path id="g4" d="M196 0Q145 0 115.5 10.0Q86 20 74.0 47.5Q62 75 62 125V708H168V145Q168 112 179.0 101.0Q190 90 228 90H265V0Z"/></defs>
+<rect x=".5" y=".5" width="76" height="37" rx="3" fill="#0A1A33" stroke="#2B4068"/>
+<g transform="translate(20.20 24.00) scale(0.01450 -0.01450)" fill="#EFE8D8"><use href="#g0" x="0"/><use href="#g1" x="580"/><use href="#g2" x="1440"/><use href="#g3" x="1968"/><use href="#g4" x="2239"/></g>
 </svg>

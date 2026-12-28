@@ -1,15 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 36" width="121" height="36" role="img" aria-label="LinkedIn">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 97 38" width="97" height="38" role="img" aria-label="LinkedIn">
 <title>LinkedIn</title>
-<style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif}
-.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
-@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
-.d{animation:blink 2.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 
-<rect x=".5" y=".5" width="120" height="35" rx="17.5" fill="#0e1117" stroke="#1e2632"/>
-<circle class="d" cx="18" cy="18" r="3.2" fill="#38bdf8"/>
-<text class="m" x="30" y="22.5" font-size="12.5" fill="#e6edf3">LinkedIn</text>
-<text class="m a" x="99" y="22.5" font-size="12.5" fill="#38bdf8">↗</text>
-
+<defs><path id="g0" d="M71 0V668H186V100H532V0Z"/><path id="g1" d="M97 0V413H23V496H204V0ZM143 586Q114 586 93.0 607.0Q72 628 72 657Q72 687 93.0 707.5Q114 728 143 728Q173 728 193.5 707.5Q214 687 214 657Q214 628 193.5 607.0Q173 586 143 586Z"/><path id="g2" d="M66 0V496H151L172 424Q185 446 206.5 464.5Q228 483 258.5 494.5Q289 506 330 506Q391 506 427.0 482.0Q463 458 479.0 414.0Q495 370 495 310V0H388V281Q388 318 382.0 349.5Q376 381 355.5 400.0Q335 419 290 419Q234 419 203.0 379.5Q172 340 172 264V0Z"/><path id="g3" d="M66 0V708H172V284L361 496H488L299 290L510 0H381L228 213L172 153V0Z"/><path id="g4" d="M286 -12Q207 -12 150.5 21.5Q94 55 63.5 113.5Q33 172 33 248Q33 327 66.5 385.0Q100 443 156.5 474.5Q213 506 283 506Q342 506 388.5 483.0Q435 460 466.0 420.0Q497 380 511.0 328.5Q525 277 521 219H141Q146 178 161.0 150.0Q176 122 196.5 106.0Q217 90 240.5 83.0Q264 76 285 76Q324 76 351.5 88.5Q379 101 395 121L489 91Q459 43 406.0 15.5Q353 -12 286 -12ZM142 295H415Q414 329 397.5 357.5Q381 386 352.0 403.5Q323 421 284 421Q253 421 222.5 409.0Q192 397 170.5 369.5Q149 342 142 295Z"/><path id="g5" d="M248 -12Q190 -12 140.5 19.0Q91 50 62.0 108.0Q33 166 33 248Q33 330 62.0 387.5Q91 445 140.5 475.5Q190 506 248 506Q301 506 342.0 483.5Q383 461 406 421V708H512V189Q512 160 515.0 111.0Q518 62 529 0H429L408 71Q383 31 342.0 9.5Q301 -12 248 -12ZM279 75Q318 75 347.0 94.5Q376 114 393.0 152.5Q410 191 410 247Q410 332 373.5 375.5Q337 419 279 419Q221 419 184.5 374.5Q148 330 148 248Q148 166 184.5 120.5Q221 75 279 75Z"/><path id="g6" d="M51 0V85H145V583H51V668H354V583H260V85H354V0Z"/></defs>
+<rect x=".5" y=".5" width="96" height="37" rx="3" fill="#0A1A33" stroke="#2B4068"/>
+<g transform="translate(19.87 24.00) scale(0.01450 -0.01450)" fill="#EFE8D8"><use href="#g0" x="0"/><use href="#g1" x="538"/><use href="#g2" x="809"/><use href="#g3" x="1368"/><use href="#g4" x="1860"/><use href="#g5" x="2408"/><use href="#g6" x="2985"/><use href="#g2" x="3390"/></g>
 </svg>

@@ -1,15 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 129 36" width="129" height="36" role="img" aria-label="Portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 38" width="96" height="38" role="img" aria-label="Portfolio">
 <title>Portfolio</title>
-<style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif}
-.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
-@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
-.d{animation:blink 2.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 
-<rect x=".5" y=".5" width="128" height="35" rx="17.5" fill="#0e1117" stroke="#1e2632"/>
-<circle class="d" cx="18" cy="18" r="3.2" fill="#2dd4bf"/>
-<text class="m" x="30" y="22.5" font-size="12.5" fill="#e6edf3">Portfolio</text>
-<text class="m a" x="107" y="22.5" font-size="12.5" fill="#2dd4bf">↗</text>
-
+<defs><path id="g0" d="M71 0V668H331Q403 668 460.0 646.0Q517 624 549.5 578.5Q582 533 582 461Q582 389 549.5 343.5Q517 298 460.0 276.0Q403 254 331 254H186V0ZM186 353H327Q387 353 425.0 377.0Q463 401 463 461Q463 521 425.0 545.5Q387 570 327 570H186Z"/><path id="g1" d="M280 -12Q234 -12 190.0 3.0Q146 18 111.0 50.0Q76 82 54.5 131.0Q33 180 33 247Q33 314 54.5 363.0Q76 412 111.0 444.0Q146 476 190.0 491.0Q234 506 280 506Q326 506 369.5 491.0Q413 476 448.0 444.0Q483 412 504.5 363.0Q526 314 526 247Q526 180 504.5 131.0Q483 82 448.0 50.0Q413 18 369.5 3.0Q326 -12 280 -12ZM280 76Q315 76 345.5 93.5Q376 111 395.0 149.0Q414 187 414 247Q414 307 395.0 344.5Q376 382 345.5 400.0Q315 418 280 418Q245 418 214.0 400.0Q183 382 164.0 344.5Q145 307 145 247Q145 187 164.0 149.0Q183 111 214.0 93.5Q245 76 280 76Z"/><path id="g2" d="M66 0V496H146L173 404Q190 438 214.5 460.5Q239 483 272.0 495.0Q305 507 345 506V398Q282 400 244.0 381.0Q206 362 189.0 323.0Q172 284 172 225V0Z"/><path id="g3" d="M232 0Q181 0 152.0 10.0Q123 20 111.5 48.0Q100 76 100 129V413H17V496H100V620H206V496H311V413H206V152Q206 112 217.0 101.0Q228 90 262 90H311V0Z"/><path id="g4" d="M97 0V413H13V496H97V577Q97 631 110.0 662.0Q123 693 156.5 705.5Q190 718 249 718H308V631H259Q224 631 213.5 619.5Q203 608 203 573V496H308V413H203V0Z"/><path id="g5" d="M196 0Q145 0 115.5 10.0Q86 20 74.0 47.5Q62 75 62 125V708H168V145Q168 112 179.0 101.0Q190 90 228 90H265V0Z"/><path id="g6" d="M97 0V413H23V496H204V0ZM143 586Q114 586 93.0 607.0Q72 628 72 657Q72 687 93.0 707.5Q114 728 143 728Q173 728 193.5 707.5Q214 687 214 657Q214 628 193.5 607.0Q173 586 143 586Z"/></defs>
+<rect x=".5" y=".5" width="95" height="37" rx="3" fill="#0A1A33" stroke="#2B4068"/>
+<g transform="translate(19.98 24.00) scale(0.01450 -0.01450)" fill="#EFE8D8"><use href="#g0" x="0"/><use href="#g1" x="598"/><use href="#g2" x="1157"/><use href="#g3" x="1542"/><use href="#g4" x="1888"/><use href="#g1" x="2195"/><use href="#g5" x="2754"/><use href="#g6" x="3035"/><use href="#g1" x="3306"/></g>
 </svg>

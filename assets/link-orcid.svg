@@ -1,15 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 97 36" width="97" height="36" role="img" aria-label="ORCID">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 85 38" width="85" height="38" role="img" aria-label="ORCID">
 <title>ORCID</title>
-<style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif}
-.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
-@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
-.d{animation:blink 2.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 
-<rect x=".5" y=".5" width="96" height="35" rx="17.5" fill="#0e1117" stroke="#1e2632"/>
-<circle class="d" cx="18" cy="18" r="3.2" fill="#2dd4bf"/>
-<text class="m" x="30" y="22.5" font-size="12.5" fill="#e6edf3">ORCID</text>
-<text class="m a" x="75" y="22.5" font-size="12.5" fill="#2dd4bf">↗</text>
-
+<defs><path id="g0" d="M364 -12Q266 -12 193.0 32.0Q120 76 79.5 154.0Q39 232 39 334Q39 436 79.5 514.0Q120 592 193.0 636.0Q266 680 364 680Q462 680 534.5 636.0Q607 592 647.5 514.0Q688 436 688 334Q688 232 647.5 154.0Q607 76 534.5 32.0Q462 -12 364 -12ZM364 84Q421 84 467.0 112.5Q513 141 540.5 196.5Q568 252 568 334Q568 416 540.5 471.5Q513 527 467.0 555.5Q421 584 364 584Q307 584 260.5 555.5Q214 527 186.5 471.5Q159 416 159 334Q159 252 186.5 196.5Q214 141 260.5 112.5Q307 84 364 84Z"/><path id="g1" d="M71 0V668H337Q408 668 464.0 647.0Q520 626 552.0 582.0Q584 538 584 468Q584 383 535.0 336.5Q486 290 408 277L608 0H470L281 268H186V0ZM186 367H336Q373 367 402.5 376.5Q432 386 448.5 408.5Q465 431 465 468Q465 505 448.5 527.5Q432 550 402.5 560.0Q373 570 336 570H186Z"/><path id="g2" d="M353 -12Q254 -12 184.0 31.5Q114 75 76.5 153.0Q39 231 39 335Q39 439 78.5 516.5Q118 594 190.0 637.0Q262 680 359 680Q447 680 515.5 640.0Q584 600 619 528L518 491Q496 534 453.5 559.0Q411 584 354 584Q300 584 255.5 555.5Q211 527 185.0 471.0Q159 415 159 335Q159 255 184.0 199.0Q209 143 254.5 113.5Q300 84 357 84Q395 84 426.5 94.5Q458 105 482.5 126.0Q507 147 522 177L623 140Q586 67 515.0 27.5Q444 -12 353 -12Z"/><path id="g3" d="M51 0V85H145V583H51V668H354V583H260V85H354V0Z"/><path id="g4" d="M71 0V668H265Q349 668 418.0 650.5Q487 633 536.0 593.5Q585 554 611.0 490.5Q637 427 637 335Q637 240 610.0 175.5Q583 111 533.0 72.5Q483 34 415.0 17.0Q347 0 265 0ZM186 97H265Q318 97 364.5 106.0Q411 115 445.5 140.0Q480 165 499.5 212.0Q519 259 519 335Q519 409 499.5 456.0Q480 503 445.5 528.5Q411 554 364.5 563.0Q318 572 265 572H186Z"/></defs>
+<rect x=".5" y=".5" width="84" height="37" rx="3" fill="#0A1A33" stroke="#2B4068"/>
+<g transform="translate(20.21 24.00) scale(0.01450 -0.01450)" fill="#EFE8D8"><use href="#g0" x="0"/><use href="#g1" x="727"/><use href="#g2" x="1343"/><use href="#g3" x="1993"/><use href="#g4" x="2398"/></g>
 </svg>

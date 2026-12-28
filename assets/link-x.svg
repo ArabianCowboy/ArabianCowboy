@@ -1,15 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 36" width="144" height="36" role="img" aria-label="X / Twitter">
-<title>X / Twitter</title>
-<style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif}
-.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
-@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
-.d{animation:blink 2.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 49 38" width="49" height="38" role="img" aria-label="X">
+<title>X</title>
 
-<rect x=".5" y=".5" width="143" height="35" rx="17.5" fill="#0e1117" stroke="#1e2632"/>
-<circle class="d" cx="18" cy="18" r="3.2" fill="#38bdf8"/>
-<text class="m" x="30" y="22.5" font-size="12.5" fill="#e6edf3">X / Twitter</text>
-<text class="m a" x="122" y="22.5" font-size="12.5" fill="#38bdf8">↗</text>
-
+<defs><path id="g0" d="M10 0 255 344 24 668H161L323 440L486 668H624L393 344L638 0H500L323 247L148 0Z"/></defs>
+<rect x=".5" y=".5" width="48" height="37" rx="3" fill="#0A1A33" stroke="#2B4068"/>
+<g transform="translate(19.80 24.00) scale(0.01450 -0.01450)" fill="#EFE8D8"><use href="#g0" x="0"/></g>
 </svg>
